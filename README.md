@@ -1,16 +1,23 @@
-## Hi there 👋
+![Ruthvik Kumar Yadav Maram · Data engineering and analytics](banner.svg)
 
-<!--
-**Ruthvikyadavm/Ruthvikyadavm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m interested in what happens between a raw event and a decision. In one project, I follow a taxi trip through a cloud pipeline. In another, I explore when an automated system should pause for human approval.
 
-Here are some ideas to get you started:
+**[LinkedIn](https://www.linkedin.com/in/ruthvikyadav/)** · [Watch the pipeline walkthrough](https://youtu.be/Cb2BpFoL30g) · [Try the operations simulator](https://ruthvikyadavm.github.io/data-2035/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+### [NYC taxi analytics on Google Cloud](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project)
+
+How does demand vary by hour and pickup zone? Follow the batch workflow from Cloud Storage through PySpark and BigQuery to Looker Studio, or explore a separate Kafka streaming experiment.
+
+[![NYC taxi dashboard](https://raw.githubusercontent.com/Ruthvikyadavm/gcp-data-pipeline-project/main/screenshots/looker_dashboard.png)](https://lookerstudio.google.com/reporting/9d456692-cd86-460e-9bbd-58e1bdc4413b)
+
+### [Data 2035 · Intelligent Operations Center](https://github.com/Ruthvikyadavm/data-2035)
+
+Should a store reorder automatically when demand spikes? In this browser prototype, you can simulate a surge, review a purchase recommendation and trace the decision in an audit log. It uses synthetic data and rule-based logic.
+
+[Launch the simulator →](https://ruthvikyadavm.github.io/data-2035/)
+
+## What I’m learning
+
+I’m exploring how to evaluate AI recommendations, detect data quality problems and decide which steps in a workflow need human review.
