@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="206" viewBox="0 0 1080 206">
+<title>JobMatch AI sample result. Five of eight technical skills match.</title>
+<rect width="1080" height="206" rx="18" fill="#0a1529"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f3f8ff">
+<text x="38" y="46" font-size="19" fill="#94afcc" letter-spacing="2">SAMPLE  /  SKILL OVERLAP</text>
+<text x="36" y="120" font-size="64" font-weight="bold">62.5%</text>
+<rect x="38" y="150" width="27" height="12" rx="4" fill="#54ebd1"/><rect x="71" y="150" width="27" height="12" rx="4" fill="#54ebd1"/><rect x="104" y="150" width="27" height="12" rx="4" fill="#54ebd1"/><rect x="137" y="150" width="27" height="12" rx="4" fill="#54ebd1"/><rect x="170" y="150" width="27" height="12" rx="4" fill="#54ebd1"/><rect x="203" y="150" width="27" height="12" rx="4" fill="#3a4667"/><rect x="236" y="150" width="27" height="12" rx="4" fill="#3a4667"/><rect x="269" y="150" width="27" height="12" rx="4" fill="#3a4667"/>
+<path stroke="#344462" d="M350 32V174"/>
+<g font-size="20" font-weight="bold"><text x="398" y="46" fill="#54ebd1">5 MATCHED</text><text x="398" y="131" fill="#b7a5ff">3 MISSING FROM THE SKILLS LIST</text></g>
+<g font-size="26"><text x="398" y="82">Python · SQL · PySpark · AWS · Airflow</text><text x="398" y="167">Kafka · Databricks · Snowflake</text></g></g></svg>
