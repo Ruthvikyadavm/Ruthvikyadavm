@@ -1,10 +1,20 @@
-![Ruthvik Kumar Yadav Maram · Data Engineer · Cloud Analytics · Applied AI](banner.svg)
+![Ruthvik Kumar Yadav Maram · Senior Data Engineer · Cloud Data Platforms · Applied AI & Automation](banner.svg)
 
-I build data pipelines and tools that help people check the evidence behind a recommendation. My projects explore how to catch stale records, handle missing data and decide when a person should review an automated result.
+I’m a **Senior Data Engineer** with nearly seven years of experience building cloud data warehouses and ETL/ELT pipelines across healthcare, financial services, government and ERP systems.
+
+I use **Snowflake, Azure Data Factory and Azure Databricks** to build data platforms. My work includes designing medallion architectures, tuning Spark jobs with PySpark, and using SQL and Python to prepare data for Power BI reporting.
 
 **[LinkedIn](https://www.linkedin.com/in/ruthvikyadav/)** · [JobMatch AI V5.1](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0) · [Cloud pipeline walkthrough](https://youtu.be/Cb2BpFoL30g) · [Operations simulator](https://ruthvikyadavm.github.io/data-2035/)
 
-## Selected work
+## Independent projects
+
+### [NYC taxi analytics](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project) · Google Cloud and PySpark
+
+How does taxi demand vary by hour and pickup zone? Follow trip records from Cloud Storage through PySpark and BigQuery to Looker Studio. A separate Kafka experiment processes events as they arrive.
+
+[![NYC taxi dashboard](https://raw.githubusercontent.com/Ruthvikyadavm/gcp-data-pipeline-project/main/screenshots/looker_dashboard.png)](https://lookerstudio.google.com/reporting/9d456692-cd86-460e-9bbd-58e1bdc4413b)
+
+[Explore the dashboard](https://lookerstudio.google.com/reporting/9d456692-cd86-460e-9bbd-58e1bdc4413b) · [View the Spark test](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project/blob/main/tests/check_batch.py) · [Inspect the Airflow workflow](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project/blob/main/dags/gcs_to_bigquery_dag.py)
 
 ### [JobMatch AI · V5.1](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0)
 
@@ -17,14 +27,6 @@ The local dashboard lets you review skills extracted from a résumé, search job
 [![Sample Data Engineer listing with matched skills and a missing Kafka requirement](https://raw.githubusercontent.com/Ruthvikyadavm/JobMatch-AI/v5.1.0/docs/screenshots/saved-jobs.png)](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0#job-discovery)
 
 [Run V5.1 locally](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0#run-locally) · [Read the quality review](https://github.com/Ruthvikyadavm/JobMatch-AI/blob/v5.1.0/QUALITY.md) · [Explore the tests](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0/tests)
-
-### [NYC taxi analytics](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project) · Google Cloud and PySpark
-
-How does taxi demand vary by hour and pickup zone? Follow trip records from Cloud Storage through PySpark and BigQuery to Looker Studio. A separate Kafka experiment processes events as they arrive.
-
-[![NYC taxi dashboard](https://raw.githubusercontent.com/Ruthvikyadavm/gcp-data-pipeline-project/main/screenshots/looker_dashboard.png)](https://lookerstudio.google.com/reporting/9d456692-cd86-460e-9bbd-58e1bdc4413b)
-
-[Explore the dashboard](https://lookerstudio.google.com/reporting/9d456692-cd86-460e-9bbd-58e1bdc4413b) · [View the Spark test](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project/blob/main/tests/check_batch.py) · [Inspect the Airflow workflow](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project/blob/main/dags/gcs_to_bigquery_dag.py)
 
 ### [Data 2035](https://github.com/Ruthvikyadavm/data-2035) · JavaScript and human oversight
 
