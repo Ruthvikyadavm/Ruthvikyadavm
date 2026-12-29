@@ -1,18 +1,22 @@
-![Ruthvik Kumar Yadav Maram · Data engineering, analytics, AI and automation](banner.svg)
+![Ruthvik Kumar Yadav Maram · Data Engineer · Cloud Analytics · Applied AI](banner.svg)
 
-I build data pipelines and interactive tools that help people check the numbers behind a decision. My projects explore how to compare skills across job postings, understand taxi demand and spot stale inventory data before placing an order.
+I build data pipelines and tools that help people check the evidence behind a recommendation. My projects explore how to catch stale records, handle missing data and decide when a person should review an automated result.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/ruthvikyadav/) · [Watch the pipeline walkthrough](https://youtu.be/Cb2BpFoL30g) · [Try the operations simulator](https://ruthvikyadavm.github.io/data-2035/)
+**[LinkedIn](https://www.linkedin.com/in/ruthvikyadav/)** · [JobMatch AI V5.1](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0) · [Cloud pipeline walkthrough](https://youtu.be/Cb2BpFoL30g) · [Operations simulator](https://ruthvikyadavm.github.io/data-2035/)
 
 ## Selected work
 
-### [JobMatch AI](https://github.com/Ruthvikyadavm/JobMatch-AI) · Python and Streamlit
+### [JobMatch AI · V5.1](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0)
 
-A posting says “Amazon Web Services” and your skills list says “AWS.” JobMatch counts that as one match. Version 1 uses local rules and a dictionary of **398 skills across 8 categories**. The percentage measures overlap with recognized technical skills and says nothing about hiring odds.
+`Python` `SQLite` `Streamlit` `Ollama`
 
-[![Sample result showing 62.5% overlap. Five of eight skills match. Kafka, Databricks and Snowflake are missing from the example list.](jobmatch-sample.svg)](https://github.com/Ruthvikyadavm/JobMatch-AI#try-the-sample)
+A job can appear in a feed today even if the employer posted it months ago. JobMatch checks publication dates, separates undated listings and considers location and seniority alongside skill matches.
 
-[Run locally](https://github.com/Ruthvikyadavm/JobMatch-AI#run-locally) · [Try the sample](https://github.com/Ruthvikyadavm/JobMatch-AI#try-the-sample) · [Explore the 36 automated tests](https://github.com/Ruthvikyadavm/JobMatch-AI#testing)
+The local dashboard lets you review skills extracted from a résumé, search job boards and save roles for comparison. An optional local Qwen model highlights passages from a posting for review. You decide where to apply.
+
+[![Sample Data Engineer listing with matched skills and a missing Kafka requirement](https://raw.githubusercontent.com/Ruthvikyadavm/JobMatch-AI/v5.1.0/docs/screenshots/saved-jobs.png)](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0#job-discovery)
+
+[Run V5.1 locally](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0#run-locally) · [Read the quality review](https://github.com/Ruthvikyadavm/JobMatch-AI/blob/v5.1.0/QUALITY.md) · [Explore the tests](https://github.com/Ruthvikyadavm/JobMatch-AI/tree/v5.1.0/tests)
 
 ### [NYC taxi analytics](https://github.com/Ruthvikyadavm/gcp-data-pipeline-project) · Google Cloud and PySpark
 
@@ -28,8 +32,7 @@ The dashboard shows 60 units in stock, but 30 orders are waiting to be processed
 
 [Launch the simulator](https://ruthvikyadavm.github.io/data-2035/) · [Follow the one-minute outage drill](https://github.com/Ruthvikyadavm/data-2035#try-a-one-minute-outage-drill)
 
-## What I’m building next
 
-I’m exploring how to make JobMatch AI distinguish required skills from preferred ones. My next learning goal is to compare language models with the current rules on the same set of labeled examples.
+## What I’m exploring
 
-[See the JobMatch AI roadmap](https://github.com/Ruthvikyadavm/JobMatch-AI#roadmap)
+How often does a recommendation hold up when someone reads the original posting? I’m interested in evaluating that question across more job types and comparing rule-based screening with local language models.
